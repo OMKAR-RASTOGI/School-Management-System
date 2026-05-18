@@ -1,0 +1,545 @@
+<!doctype html>
+{% load static %}
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>School Management</title>
+
+    <!-- === font family === -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Handlee&family=Nunito&display=swap" rel="stylesheet">
+
+
+    <!-- === Bootstrap Css === -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+
+    <!-- === Font Awesome Links === -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    <!-- === custom css link === -->
+
+    <link rel="stylesheet" href="{% static 'assets/front/style.css' %}">
+
+
+</head>
+
+<body>
+
+    <header>
+
+        <!-- === navbar section === -->
+        <nav class="main-nav">
+            <div class="nav-logo">
+                <div class="nav-logo-icon">
+                    {% comment %} <img src="{% static 'assets/front/Images/teddy-bear.png' %}" alt="" height="45"> {% endcomment %}
+                </div>
+                <div class="nav-logo-text">
+                    SchoolManSys
+                </div>
+            </div>
+
+            <div class="nav-items">
+                <div class="nav-links active">
+                    <a href="{% url "index" %}">Home</a>
+                </div>
+                <div class="nav-links">
+                    <a href="{% url "about" %}">About</a>
+                </div>
+                <div class="nav-links">
+                    <a href="{% url "events" %}">Events</a>
+                </div>
+                <div class="nav-links">
+                    <a href="{% url "contact" %}">Contact</a>
+                </div>
+            </div>
+
+            <div class="nav-button">
+             <a href="{% url "login" %}" > <button type="button" name="button">LogIn</button></a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- === hero section === -->
+
+        <section class="hero">
+
+            <div class="hero-tab">
+                <div class="hero-text">
+                    <div class="hero-text-top">
+                        Kids Learning Center
+                    </div>
+                    <div class="hero-text-middle">
+                        New Approach to Kids Education
+                    </div>
+                    <div class="hero-text-bottom">
+                        Sea ipsum kasd eirmod kasd magna, est sea et diam ipsum est amet sed sit. Ipsum dolor no justo
+                        dolor et, lorem ut dolor erat dolore sed ipsum at ipsum nonumy amet. Clita lorem dolore sed stet
+                        et est justo dolore.
+                    </div>
+                    <div class="hero-text-button mt-4 ">
+                        <button type="button">Learn More</button>
+                    </div>
+                </div>
+                <div class="hero-image mt-5">
+                    <img src="{% static 'assets/front/Images/header.png'%}" alt="" class="img-fluid">
+                </div>
+            </div>
+        </section>
+
+
+        <!-- .services section -->
+
+        <section class="services">
+            <div class="container services-container">
+                <div class="services-row">
+                    <div class="services-col">
+                        <div class="services-col-icon">
+                            <img src="{% static 'assets/front/Images/fence.gif'%}" alt="" height="50">
+                        </div>
+                        <div class="services-col-text">
+                            <h1>Play Ground</h1>
+                            <p>
+                                A vibrant school playground, echoing with laughter, adorned with swings, slides, and
+                                colorful play structures. In our school
+                                very big playground for children.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="services-col">
+                        <div class="services-col-icon">
+                            <img src="{% static 'assets/front/Images/drums.gif'%}" alt="" height="50">
+                        </div>
+                        <div class="services-col-text">
+                            <h1>Music and Dance</h1>
+                            <p>
+
+                                A dynamic dance studio pulsating with rhythm, where students explore movement, harmony,
+                                and self-expression through music.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="services-col">
+                        <div class="services-col-icon">
+                            <img src="{% static 'assets/front/Images/crayons.gif'%}" alt="" height="50">
+                        </div>
+                        <div class="services-col-text">
+                            <h1>Arts and Crafts</h1>
+                            <p>
+
+                                An artsy haven buzzing with creativity, where young minds paint, sculpt, and craft
+                                masterpieces with boundless imagination.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="services-row">
+                    <div class="services-col">
+                        <div class="services-col-icon">
+                            <img src="{% static 'assets/front/Images/hail.gif'%}" alt="" height="50">
+                        </div>
+                        <div class="services-col-text">
+                            <h1>Safe Transportation</h1>
+                            <p>
+                                A reliable transport hub ensuring students' safe journeys, with attentive drivers and
+                                well-maintained vehicles for peace of mind.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="services-col">
+                        <div class="services-col-icon">
+                            <img src="{% static 'assets/front/Images/sandwich.gif'%}" alt="" height="50">
+                        </div>
+                        <div class="services-col-text">
+                            <h1>Healthy food</h1>
+                            <p>
+
+                                A nutritious oasis offering flavorful meals, sourced responsibly, nourishing young
+                                bodies and minds for optimal growth.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="services-col">
+                        <div class="services-col-icon">
+                            <img src="{% static 'assets/front/Images/backpack.gif'%}" alt="" height="50">
+                        </div>
+                        <div class="services-col-text">
+                            <h1>Educational Tour</h1>
+                            <p>
+
+                                A thrilling journey of discovery, where students explore diverse cultures, history, and
+                                nature, enriching their learning beyond classrooms.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- === learn about us section === -->
+
+        <section class="about-us" id="about">
+            <div class="container about-container">
+                <div class="about-image">
+                    <img src="{% static 'assets/front/Images/about-1.jpg'%}" alt="">
+                </div>
+                <div class="about-texts">
+                    <div class="about-texts-top">
+                        <div class="about-texts-top-after-effect">
+                            LEARN ABOUT US
+                        </div>
+                        <div class="about-texts-top-heading">
+                            Best School For Your Kids
+                        </div>
+                        <div class="about-texts-top-about">
+                            Discover the ideal educational haven for your children, fostering holistic growth through innovative teaching methods, dedicated faculty, state-of-the-art facilities, and a nurturing environment that encourages curiosity, critical thinking, and lifelong learning.
+                        </div>
+                    </div>
+                    <div class="about-texts-middle">
+                        <div class="about-texts-middle-image">
+                            <img src="{% static 'assets/front/Images/about-2.jpg'%}" alt="" height="120">
+                        </div>
+                        <div class="about-texts-middle-list">
+                            <ul>
+                                <li><i class="fa-solid fa-check"></i>Academic Excellence </li>
+                                <li><i class="fa-solid fa-check"></i> Holistic Development</li>
+                                <li style="border-bottom: 1px solid #dadada;"><i class="fa-solid fa-check"></i>
+                                    Innovation in Education</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="about-texts-bottom">
+                      <button type="button">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- === popular classes === -->
+
+        <section class="classes" id="class">
+            <div class="container classes-container">
+                <div class="classes-heading">
+
+                    <!-- <h5 class="top-heading">
+                    POPULAR CLASSES
+                </h5> -->
+                    <h2 class="second-heading">
+                        Classes for Your Kids
+                        </h5>
+                </div>
+
+                <div class="about-classes">
+                    <div class="class">
+                        <div class="class-image">
+                            <img src="{% static 'assets/front/Images/class-1.jpg'%}" alt="">
+                        </div>
+                        <div class="class-heading">
+                            <h3>Drawing Class</h3>
+                            <p>Embark on a linguistic journey in our language learning class, where students immerse themselves in diverse cultures, mastering communication skills with interactive lessons and cultural enrichment.</p>
+                        </div>
+                        <div class="class-details">
+                            <table>
+                                <tr>
+                                    <td class="td-head">Age of Kids</td>
+                                    <td class="td-border">3 - 6 Years</td>
+                                </tr>
+                                <tr>
+                                    <td class="td-head">Total Seats</td>
+                                    <td class="td-border">40 Seats</td>
+                                </tr>
+                                <tr>
+                                    <td class="td-head">Class Time</td>
+                                    <td class="td-border">08:00 - 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td class="td-head">Tution Fee</td>
+                                    <td class="td-border">$290 / Month</td>
+                                </tr>
+                            </table>
+                        </div>
+
+                        <!-- <div class="class-enroll-button">
+                            <button type="button">Join Now</button>
+                        </div> -->
+                    </div>
+                    <div class="class">
+                        <div class="class-image">
+                            <img src="{% static 'assets/front/Images/class-2.jpg'%}" alt="">
+                        </div>
+                        <div class="class-heading">
+                            <h3>Language Learning</h3>
+                            <p>Embark on a linguistic journey in our language learning class, where students immerse themselves in diverse cultures, mastering communication skills with interactive lessons and cultural enrichment.</p>
+                        </div>
+                        <div class="class-details">
+                            <table>
+                                <tr>
+                                    <td class="td-head">Age of Kids</td>
+                                    <td class="td-border">3 - 6 Years</td>
+                                </tr>
+                                <tr>
+                                    <td class="td-head">Total Seats</td>
+                                    <td class="td-border">40 Seats</td>
+                                </tr>
+                                <tr>
+                                    <td class="td-head">Class Time</td>
+                                    <td class="td-border">08:00 - 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td class="td-head">Tution Fee</td>
+                                    <td class="td-border">$290 / Month</td>
+                                </tr>
+                            </table>
+                        </div>
+
+                        <!-- <div class="class-enroll-button">
+                            <button type="button">Join Now</button>
+                        </div> -->
+
+                    </div>
+                    <div class="class">
+                        <div class="class-image">
+                            <img src="{% static 'assets/front/Images/class-3.jpg'%}" alt="">
+                        </div>
+                        <div class="class-heading">
+                            <h3>Basic Science</h3>
+                            <p>Embark on a linguistic journey in our language learning class, where students immerse themselves in diverse cultures, mastering communication skills with interactive lessons and cultural enrichment.</p>
+                        </div>
+                        <div class="class-details">
+                            <table>
+                                <tr>
+                                    <td class="td-head">Age of Kids</td>
+                                    <td class="td-border">3 - 6 Years</td>
+                                </tr>
+                                <tr>
+                                    <td class="td-head">Total Seats</td>
+                                    <td class="td-border">40 Seats</td>
+                                </tr>
+                                <tr>
+                                    <td class="td-head">Class Time</td>
+                                    <td class="td-border">08:00 - 10:00</td>
+                                </tr>
+                                <tr>
+                                    <td class="td-head">Tution Fee</td>
+                                    <td class="td-border">$290 / Month</td>
+                                </tr>
+                            </table>
+                        </div>
+
+                        <!-- <div class="class-enroll-button">
+                            <button type="button">Join Now</button>
+                        </div> -->
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- === Blog section === -->
+
+        <section class="classes" id="blog">
+            <div class="container classes-container">
+                <div class="classes-heading">
+
+                    <!-- <h5 class="top-heading">
+                    POPULAR CLASSES
+                </h5> -->
+                    <h2 class="second-heading">
+                        Latest Articles From Blog
+                        </h5>
+                </div>
+
+                <div class="about-classes">
+                    <div class="class">
+                        <div class="class-image">
+                            <img src="{% static 'assets/front/Images/blog-1.jpg'%}" alt="">
+                        </div>
+                        <div class="blog-heading">
+                            <h3>Diam amet eos at no eos</h3>
+                            <div class="class-heading-icons">
+                                <div class="icon"><i class="fa-solid fa-user"></i>Admin</div>
+                                <div class="icon"><i class="fa-solid fa-folder"></i>Web Design</div>
+                                <div class="icon"><i class="fa-solid fa-comments"></i>15</div>
+                            </div>
+                            <p>Sed kasd sea sed at elitr sed ipsum justo, sit nonumy diam eirmod, duo et sed sit eirmod
+                                kasd clita tempor dolor stet lorem. Tempor ipsum justo amet stet...</p>
+                        </div>
+
+                        <div class="class-enroll-button">
+                            <button type="button">Join Now</button>
+                        </div>
+                    </div>
+
+                    <div class="class">
+                        <div class="class-image">
+                            <img src="{% static 'assets/front/Images/class-2.jpg'%}" alt="">
+                        </div>
+                        <div class="blog-heading">
+                            <h3>Diam amet eos at no eos</h3>
+                            <div class="class-heading-icons">
+                                <div class="icon"><i class="fa-solid fa-user"></i>Admin</div>
+                                <div class="icon"><i class="fa-solid fa-folder"></i>Web Design</div>
+                                <div class="icon"><i class="fa-solid fa-comments"></i>15</div>
+                            </div>
+                            <p>Sed kasd sea sed at elitr sed ipsum justo, sit nonumy diam eirmod, duo et sed sit eirmod
+                                kasd clita tempor dolor stet lorem. Tempor ipsum justo amet stet...</p>
+                        </div>
+
+                        <div class="class-enroll-button">
+                            <button type="button">Join Now</button>
+                        </div>
+
+                    </div>
+                    <div class="class">
+                        <div class="class-image">
+                            <img src="{% static 'assets/front/Images/class-3.jpg'%}" alt="">
+                        </div>
+                        <div class="blog-heading">
+                            <h3>Diam amet eos at no eos</h3>
+                            <div class="class-heading-icons">
+                                <div class="icon"><i class="fa-solid fa-user"></i>Admin</div>
+                                <div class="icon"><i class="fa-solid fa-folder"></i>Web Design</div>
+                                <div class="icon"><i class="fa-solid fa-comments"></i>15</div>
+                            </div>
+                            <p>Sed kasd sea sed at elitr sed ipsum justo, sit nonumy diam eirmod, duo et sed sit eirmod
+                                kasd clita tempor dolor stet lorem. Tempor ipsum justo amet stet...</p>
+                        </div>
+
+                        <div class="class-enroll-button">
+                            <button type="button">Join Now</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+
+    <footer>
+
+        <Section class="footer" id="foot">
+            <div class="footer-kidkinder">
+                <div class="kidkinder-heading">
+                    <div class="kidkinder-heading-logo">
+                        {% comment %} <img src="{% static 'assets/front/Images/teddy-bear.png'%}" alt="" height="50"> {% endcomment %}
+                        <h1>SchoolManSys</h1>
+                    </div>
+                    <div class="kidkinder-heading-details">
+                        <p>Labore dolor amet ipsum ea, erat sit ipsum duo eos. Volup amet ea dolor et magna dolor, elitr
+                            rebum duo est sed diam elitr. Stet elitr stet diam duo eos rebum ipsum diam ipsum elitr.</p>
+                    </div>
+                </div>
+                <div class="kidkinder-icons">
+                    <div class="kidkinder-icons-image">
+                        <a href="#"> <img src="{% static 'assets/front/Images/twitter.png'%}" alt=""> </a>
+                    </div>
+                    <div class="kidkinder-icons-image">
+                        <a href="#"> <img src="{% static 'assets/front/Images/facebook.png'%}" alt=""> </a>
+                    </div>
+                    <div class="kidkinder-icons-image">
+                        <a href="#"> <img src="{% static 'assets/front/Images/instagram.png'%}" alt=""> </a>
+                    </div>
+                    <div class="kidkinder-icons-image">
+                        <a href="#"> <img src="{% static 'assets/front/Images/linkedin.png'%}" alt=""> </a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="footer-touch">
+                <div class="footer-touch-heading">
+                    <h1>Get In Touch</h1>
+                </div>
+                <div class="footer-touch-address">
+
+                    <div class="footer-touch-address-details">
+                        <div class="detail-icon">
+                            <img src="{% static 'assets/front/Images/location-pin.gif'%}" alt="">
+                        </div>
+                        <div class="address-details-text">
+                            <h2>Address</h2>
+                            <p>123 Street, Varanasi, India</p>
+                        </div>
+                    </div>
+
+                    <div class="footer-touch-address-details">
+                        <div class="detail-icon">
+                            <img src="{% static 'assets/front/Images/message (1).gif'%}" alt="">
+                        </div>
+                        <div class="address-details-text">
+                            <h2>Email</h2>
+                            <p>Example@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="footer-touch-address-details">
+                        <div class="detail-icon">
+                            <img src="{% static 'assets/front/Images/phone-contact.gif'%}" alt="">
+                        </div>
+                        <div class="address-details-text">
+                            <h2>Phone</h2>
+                            <p>+012 345 67890</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <div class="footer-links-heading">
+                    <h1>Quick Links</h1>
+                </div>
+                <div class="footer-links-list">
+                    <ul>
+                       <a href="{% url "login" %}" > <li><i class="fa-solid fa-angle-right"></i>Home</li><a/>
+                       <a href="{% url "about" %}" > <li><i class="fa-solid fa-angle-right"></i>About</li></a>
+                       <a href="{% url "events" %}" > <li><i class="fa-solid fa-angle-right"></i>Events</li></a>
+                       <a href="{% url "contact" %}" > <li><i class="fa-solid fa-angle-right"></i>Contact</li></a>
+                    </ul>
+                </div>
+            </div>
+
+ 
+
+        </Section>
+
+        <section class="copyright">
+
+            <div class="footer-copyright">
+                <p>&copy; <span> Copyright@ 2024</span>. All Rights Reserved.</p>
+            </div>
+
+        </section>
+
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+
+</body>
+
+</html>

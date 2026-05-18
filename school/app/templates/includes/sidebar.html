@@ -1,0 +1,105 @@
+{% load static %}
+<div class="sidebar" id="sidebar">
+    <div class="sidebar-inner slimscroll">
+       <div id="sidebar-menu" class="sidebar-menu">
+         {% if user.user_type == '1' %}
+          <ul>
+             <li class="menu-title">
+                <span>Main Menu</span>
+             </li>
+             <li>
+               <a href="{% url "hod_home" %}"><i class="fas fa-holly-berry"></i> <span>Dashboard</span></a>
+            </li>
+             <li class="submenu">
+                <a href="#"><i class="fas fa-holly-berry"></i> <span> Students</span> <span class="menu-arrow"></span></a>
+                <ul>
+                   <li><a href="{% url "view_student" %}">View Student </a></li>
+                   <li><a href="{% url "add_student" %}">Add Student </a></li>
+                   
+                </ul>
+             </li>
+             <li class="submenu">
+                <a href="#"><i class="fas fa-holly-berry"></i> <span> Staff</span> <span class="menu-arrow"></span></a>
+                <ul>
+                   <li><a href="{% url "view_staff" %}">View Staff </a></li>
+                   <li><a href="{% url "add_staff" %}">Add Staff</a></li>
+                  
+                </ul>
+             </li>
+             <li class="submenu">
+                <a href="#"><i class="fas fa-holly-berry"></i> <span> Class</span> <span class="menu-arrow"></span></a>
+                <ul>
+                   <li><a href="{% url "view_course" %}">View Class </a></li>
+                   <li><a href="{% url "add_course" %}">Add Class </a></li>
+
+                </ul>
+             </li>
+             <li class="submenu">
+                <a href="#"><i class="fas fa-holly-berry"></i> <span> Subjects</span><span class="menu-arrow"></span></a>
+                <ul>
+                   <li><a href="{% url "view_subject" %}">View Subject </a></li>
+                   <li><a href="{% url "add_subject" %}">Add Subject </a></li>
+                </ul>
+             </li>
+             <li class="submenu">
+               <a href="#"><i class="fas fa-holly-berry"></i> <span> Session</span> <span class="menu-arrow"></span></a>
+               <ul>
+                  <li><a href="{% url "view_session" %}">View Session </a></li>
+                  <li><a href="{% url "add_session" %}">Add Session </a></li>
+               </ul>
+            </li>
+            <li>
+               <a href="{% url "view_query" %}"><i class="fas fa-holly-berry"></i> <span>Query Lists</span></a>
+            </li>
+            <li> 
+               <a href="{% url "index" %}"><i class="fas fa-holly-berry"></i> <span>Logout</span></a>
+            </li>
+          </ul>
+          {% elif user.user_type == "2" %}
+          <ul>
+            <li class="menu-title">
+               <span>Main Menu</span>
+            </li>
+            <li>
+              <a href="{% url "staff_home" %}"><i class="fas fa-holly-berry"></i> <span>Dashboard</span></a>
+           </li>
+         <li>
+            <a href="{% url "add_notes" %}"><i class="fas fa-holly-berry"></i> <span>Add Notes</span></a>
+         </li>
+         <li>
+            <a href="{% url "view_notes" %}"><i class="fas fa-holly-berry"></i> <span>View Notes</span></a>
+         </li>
+         <li>
+            <li>
+               <a href="{% url "add_assignment" %}"><i class="fas fa-holly-berry"></i> <span>Add Assignment</span></a>
+            </li>
+            <li>
+               <a href="{% url "view_assignment" %}"><i class="fas fa-holly-berry"></i> <span>View Assignment</span></a>
+            </li>
+            <li>
+            <a href="{% url "index" %}"><i class="fas fa-holly-berry"></i> <span>Logout</span></a>
+         </li>
+         </ul>
+         {% else %}
+         <ul>
+            <li class="menu-title">
+               <span>Main Menu</span>
+            </li>
+            <li>
+              <a href="{% url "student_home" %}"><i class="fas fa-holly-berry"></i> <span>Dashboard</span></a>
+           </li>
+
+         <li>
+            <a href="{% url "view_note" %}"><i class="fas fa-holly-berry"></i> <span>View Notes</span></a>
+         </li>
+         <li>
+            <a href="{% url "view_assignments" %}"><i class="fas fa-holly-berry"></i> <span>View Assignment</span></a>
+         </li>
+         <li>
+            <a href="{% url "index" %}"><i class="fas fa-holly-berry"></i> <span>Logout</span></a>
+         </li>
+         </ul>
+          {% endif %}
+       </div>
+    </div>
+ </div>

@@ -1,0 +1,215 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Handlee family, Nunito;
+}
+
+
+/* Navbar section */
+
+.main-nav {
+    display: flex;
+    justify-content: space-around;
+    margin: 5px 10px;
+}
+
+#nav-icon {
+    height: 40px;
+    color: red;
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-logo-text {
+    font-size: 50px;
+    font-weight: 900;
+    color: rgb(23, 162, 184);
+}
+
+.nav-items {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+
+}
+
+.nav-links a:hover {
+    color: #17a2b8;
+}
+
+.active a {
+    color: rgb(23, 162, 184);
+}
+
+.dropbtn {
+    background-color: #fff;
+    color: black;
+    font-weight: bold;
+    padding: 16px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown:hover button {
+    color: #17a2b8;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #fff;
+    min-width: 150px;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    font-weight: bold;
+    font-family: handlee family, Nunito;
+}
+
+.dropdown-content a:hover {
+    background-color: #f1f1f1
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+
+.nav-button {
+    display: flex;
+    align-items: center;
+}
+
+.nav-button button {
+    padding: 10px 35px;
+    border: none;
+    background-color: rgb(23, 162, 184);
+    color: #fff;
+    border-radius: 50px;
+}
+
+/* events gallery */
+
+.event-hero {
+    height: 350px;
+    width: 100%;
+    background-color: #17a2b8;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    line-height: 0px;
+}
+
+.event-hero h2 {
+    color: #fff;
+    font-size: 75px;
+    font-weight: bold;
+}
+
+.event-hero p {
+    font-size: 18px;
+    color: #fff
+}
+
+.event-hero a {
+    text-decoration: none;
+    color: #fff;
+    margin-right: 10px;
+}
+
+.event-hero span {
+    margin-left: 10px;
+}
+
+/* event gallery images */
+
+.event-container {
+    margin-top: 50px;
+    margin-bottom: 100px;
+}
+
+.event-container h2 {
+    text-align: center;
+    color: #00394f;
+    font-size: 45px;
+    font-family: "Handlee", cursive;
+    font-weight: bold;
+}
+
+/* event images */
+
+.all-event-images {
+    margin-top: 50px;
+}
+
+.img-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.img-col {
+    margin-right: 20px;
+}
+
+.img-col img {
+    height: 250px;
+    border-radius: 5px;
+    transition: 0.3s ease-out;
+}
+
+.img-col img:hover {
+    transform: translateY(-5%);
+    box-shadow: 0px 0px 7px #17a2b8;
+    border-radius: 50%;
+}
+
+
+/* copyright */
+
+.copyright {
+    background-color: #00394f;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.footer-copyright {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    color: #fff;
+
+}
+
+.footer-copyright span {
+    color: #138496;
+    font-weight: 900;
+
+}

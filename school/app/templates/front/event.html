@@ -1,0 +1,155 @@
+<!doctype html>
+{% load static %}
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Events</title>
+
+
+
+  <!-- === Bootstrap css === -->
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+
+  <!-- === font family === -->
+
+  <link href="https://fonts.googleapis.com/css2?family=Handlee&family=Nunito&display=swap" rel="stylesheet">
+
+  <!-- === Font Awesome Links === -->
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- === custom css === -->
+
+  <link rel="stylesheet" href="{% static 'assets/front//event.css'%}">
+
+
+
+</head>
+
+<body>
+
+  <!-- === Header Section === -->
+
+  <header>
+
+    <!-- === Navbar section === -->
+
+    <nav class="main-nav">
+      <div class="nav-logo">
+        <div class="nav-logo-icon">
+          <img src="{% static 'assets/front/Images/teddy-bear.png'%}" alt="" height="45">
+        </div>
+        <div class="nav-logo-text">
+            SchoolManSys
+        </div>
+      </div>
+
+      <div class="nav-items">
+        <div class="nav-links ">
+          <a href="{% url "index" %}">Home</a>
+        </div>
+        <div class="nav-links">
+          <a href="{% url "about" %}">About</a>
+        </div>
+      
+        <div class="nav-links active">
+          <a href="{% url "events" %}">Events</a>
+        </div>
+        <div class="nav-links">
+          <a href="{% url "contact" %}">Contact</a>
+        </div>
+      </div>
+
+      <div class="nav-button">
+        <a href="{% url "login" %}" ><button type="button" name="button">LogIn</button></a>
+      </div>
+    </nav>
+
+  </header>
+
+  <!-- === End Header section === -->
+
+
+
+  <!-- === main section === -->
+
+
+  <main>
+
+    <!-- events gallery -->
+
+    <div class="event-hero">
+      <h2>Gallery</h2>
+      <p><a href="{% url "index" %}">Home</a>/ <span>Gallery</span></p>
+    </div>
+
+    <div class="container event-container">
+
+      <h2>Our Kids School Gallery</h2>
+      <div class="all-event-images">
+        <div class="img-row">
+          <div class="img-col">
+            <img src="{% static 'assets/front/Images/portfolio-1.jpg'%}" alt="">
+          </div>
+          <div class="img-col">
+            <img src="{% static 'assets/front/Images/portfolio-2.jpg'%}" alt="">
+          </div>
+          <div class="img-col">
+            <img src="{% static 'assets/front/Images/portfolio-3.jpg'%}" alt="">
+          </div>
+        </div>
+
+        <div class="img-row">
+          <div class="img-col">
+            <img src="{% static 'assets/front/Images/portfolio-4.jpg'%}" alt="">
+          </div>
+          <div class="img-col">
+            <img src="{% static 'assets/front/Images/portfolio-5.jpg'%}" alt="">
+          </div>
+          <div class="img-col">
+            <img src="{% static 'assets/front/Images/portfolio-6.jpg'%}" alt="">
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+  </main>
+
+
+  <!-- === End main section === -->
+
+
+
+  <!-- === footer section === -->
+
+  <footer>
+    <section class="copyright">
+
+      <div class="footer-copyright">
+        <p>&copy; <span> Copyright@ 2024</span>. All Rights Reserved.</p>
+      </div>
+
+    </section>
+  </footer>
+
+  <!-- === End footer section === -->
+
+
+  <!-- === Bootstrap Javascript === -->
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block content %}
+
+
+<div class="row">
+    <div class="col-md-12">
+        <div class="about-info">
+            <h4>Profile</h4>
+            <div class="media mt-3">
+                <img src="/{{std.admin.profile_pic}}" height="250" width="200" class="mr-3" alt="...">
+                <div class="media-body">
+                    <ul>
+                        <li>
+                            <span class="title-span">Full Name : </span>
+                            <span class="info-span">{{std.admin.first_name}} {{std.admin.last_name}}</span>
+                        </li>
+                        <li>
+                            <span class="title-span">Class : </span>
+                            <span class="info-span">{{std.course_id.name}}</span>
+                        </li>
+
+                        <li>
+                            <span class="title-span">Email : </span>
+                            <span class="info-span">{{std.admin.email}}</span>
+                        </li>
+                        <li>
+                            <span class="title-span">Gender : </span>
+                            <span class="info-span">{{std.gender}}</span>
+                        </li>
+                        <li>
+                            <span class="title-span">Address : </span>
+                            <span class="info-span">{{std.address}}</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+{% endblock content %}

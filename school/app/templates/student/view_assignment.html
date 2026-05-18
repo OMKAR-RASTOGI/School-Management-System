@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+
+<div class="content container-fluid">
+    <div class="page-header">
+       <div class="row align-items-center">
+          <div class="col">
+             <h3 class="page-title">Assignment</h3>
+             <ul class="breadcrumb">
+                <li class="breadcrumb-item"><a href="{% url "student_home" %}">Dashboard</a></li>
+                <li class="breadcrumb-item active">Assignment</li>
+             </ul>
+          </div>
+          
+       </div>
+    </div>
+    <div class="row">
+       <div class="col-sm-12">
+          <div class="card card-table">
+             <div class="card-body">
+                <div class="table-responsive">
+                    {% if messages %}
+                    {% for message in messages %}
+                    {% if  message.tags == 'success' %} 
+                    <div class="alert alert-warning alert-dismissible fade show" role="alert">
+                         {{message}}
+                        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                      </div>
+                    {% endif %}
+                      {% endfor %}
+                      {% endif %} 
+                   <table id="table_id" class="table table-hover table-center mb-0 ">
+                      <thead>
+                         <tr>
+                            <th>ID</th>
+                            <th>Assignment Title</th>
+                            <th>Class</th>
+                            <th>Subject</th>
+                            <th>Created_at</th>
+                         </tr>
+                      </thead>
+                      <tbody>
+                        {% for i in assignment %}
+                         <tr>
+                            <td>{{forloop.counter}}</td>
+                            <td>
+                               <h2 class="table-avatar">
+                                  <a href="{{i.notes_file.url}}">{{i.title}}</a>
+                               </h2>
+                            </td>
+                            <td>{{i.course.name}}</td>
+                            <td>{{i.subject.name}}</td>
+                            <td>{{i.created_at}}</td>
+                            
+                         </tr>
+                         {% endfor %}
+                      </tbody>
+                   </table>
+                </div>
+             </div>
+          </div>
+       </div>
+
+{% endblock content %}

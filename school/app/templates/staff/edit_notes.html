@@ -1,0 +1,98 @@
+
+{% extends "base.html" %}
+{% block content %}
+
+<div class="row">
+    <div class="col-sm-11">
+        <div class="card">
+            <div class="card-body">
+                <form method="post" action={% url "update_notes" %} enctype="multipart/form-data">
+                    {% csrf_token %}
+                        <div class="col-sm-11">
+                            <h5 class="form-title"><span>Add Notes</span></h5>
+                        </div>
+                        {% if messages %}
+                        {% for message in messages %}
+                        {% if  message.tags == 'error' %} 
+                        <div class="alert alert-warning alert-dismissible fade show" role="alert">
+                             {{message}}
+                            {% comment %} <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button> {% endcomment %}
+                          </div>
+                        {% endif %}
+                          {% endfor %}
+                          {% endif %} 
+
+
+                          {% if messages %}
+                          {% for message in messages %}
+                          {% if  message.tags == 'success' %} 
+                          <div class="alert alert-warning alert-dismissible fade show" role="alert">
+                               {{message}}
+                              {% comment %} <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button> {% endcomment %}
+                            </div>
+                          {% endif %}
+                            {% endfor %}
+                            {% endif %} 
+
+                            {% if messages %}
+                            {% for message in messages %}
+                            {% if  message.tags == 'warning' %} 
+                            <div class="alert alert-warning alert-dismissible fade show" role="alert">
+                                 {{message}}
+                                {% comment %} <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button> {% endcomment %}
+                              </div>
+                            {% endif %}
+                              {% endfor %}
+                              {% endif %} 
+
+                            <div class="col-sm-11">
+                                <div class="form-group">
+                                    <label>Title</label>
+                                    <input type="text" class="form-control" name="title" value="{{notes.title}}" required>
+                                    <input type="text" class="form-control" name="notes_id" value="{{notes.id}}" hidden>
+                                </div>
+                            </div>
+                       
+                    
+                        <div class="col-12 col-sm-6">
+                            <div class="form-group">
+                               <label>Class</label>
+                               <select class="form-control" name="course_id" required>
+                                  <option>Select Class</option>
+                                  {% for i in course %}
+                                  <option value="{{i.id}}">{{i.name}}</option>
+                                  {% endfor %}
+                               </select>
+                            </div>
+                         </div>
+                         <div class="col-12 col-sm-6">
+                            <div class="form-group" >
+                               <label>Subjects</label>
+                               <select class="form-control" name="subject_id" required>
+                                  <option>Select Subject</option>
+                                  {% for i in subject %}
+                                  <option value="{{i.id}}">{{i.name}}</option>
+                                  {% endfor %}
+                               </select>
+                            </div>
+                         </div>
+                         <div class="col-sm-11">
+                            <div class="form-group">
+                                <label>Upload notes</label>
+                                <input type="file" class="form-control" name="notes_file" required>
+                            </div>
+                        </div>
+                        
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-primary">Update</button>
+                        </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock content %}
+
+
+
